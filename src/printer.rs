@@ -60,6 +60,9 @@ pub fn statement(stmt: &Stmt, program: &Program) -> String {
                 expression(condition),
                 statement(body, program)
             )
+        },
+        Stmt::Assert { expression: expr, .. } => {
+            format!("(assert {})", expression(expr))
         }
     }
 }

@@ -1,0 +1,2 @@
+assert(nil);
+// [line 1] Runtime error: Assertion failed.

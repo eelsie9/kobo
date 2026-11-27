@@ -166,6 +166,10 @@ fn end_scope(&mut self) -> usize {
                     self.expression(e);
                 }
             }
+
+            Stmt::Assert { expression, .. } => {
+                self.expression(expression);
+            }
         }
     }
 

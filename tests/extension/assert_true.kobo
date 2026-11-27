@@ -1,0 +1,4 @@
+assert(true);
+assert(1);
+assert("hello");
+print "assertions passed"; // expect: assertions passed

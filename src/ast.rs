@@ -129,4 +129,8 @@ pub enum Stmt {
         slot: Option<usize>,
     },
     Return(Option<Expr>),
+    Assert {
+        expression: Expr,
+        line: usize,
+    },
 }
