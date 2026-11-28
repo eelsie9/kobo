@@ -44,6 +44,7 @@ pub enum Op {
     Not,
     Negate,
     Print,
+    Assert,
 
     /// Absolute index into `code`, not a relative offset. A real VM uses an offset so the
     /// operand fits in two bytes; an absolute target is readable in a disassembly.

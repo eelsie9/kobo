@@ -33,7 +33,7 @@ pub fn interpret(program: &Program) -> Result<(), RuntimeError> {
 }
 
 fn truthy(value: &Value) -> bool {
-    !matches!(value, Value::Bool(false))
+    !matches!(value, Value::Nil | Value::Bool(false))
 }
 
 fn execute(stmt: &Stmt, env: &mut Environment, program: &Program) -> Exec<()> {
